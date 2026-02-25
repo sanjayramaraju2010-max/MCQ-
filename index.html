@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>MCQ Solver</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="logo">MCQ Solver</div>
+  <div class="info">
+    Question <span id="qnum">1</span> |
+    Score <span id="score">0</span> |
+    Time <span id="timer">45:00</span>
+  </div>
+</div>
+
+<div class="main">
+
+  <div class="paper">
+    <iframe src="paper.pdf"></iframe>
+  </div>
+
+  <div class="panel">
+
+    <div class="answers">
+      <button onclick="selectAnswer('A')" id="A">A</button>
+      <button onclick="selectAnswer('B')" id="B">B</button>
+      <button onclick="selectAnswer('C')" id="C">C</button>
+      <button onclick="selectAnswer('D')" id="D">D</button>
+    </div>
+
+    <div class="nav">
+      <button onclick="prev()">Previous</button>
+      <button onclick="next()">Next</button>
+      <button onclick="finish()">Finish</button>
+    </div>
+
+    <div id="grid"></div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
